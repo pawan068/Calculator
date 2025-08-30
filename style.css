@@ -1,0 +1,77 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(320deg ,pink,skyblue );
+}
+.container{
+ max-width: 400px;
+ max-height: 500px;
+ overflow: hidden;
+ height: fit-content;
+  background-color: rgb(46, 42, 42);
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 2px 2px 12px rgb(0, 0, 0);
+  margin: 10px;
+}
+
+.buttons{
+  display: grid;
+  grid-template-columns: repeat(4 ,1fr);
+  grid-template-rows: repeat(5,auto);
+   gap: 10px;
+   margin: 0px 0px;
+  margin-top: 15px;
+}
+button{
+  padding: 5px 5px;
+  margin: 5px 5px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 25px;
+  background-color:rgb(46, 42, 42) ;
+  color: white;
+  background: #363434;
+ transition: transform 0.5s ease;
+ box-shadow: 2px 0px 5px black;
+}
+button:hover{
+  background-color: rgb(88, 84, 84);
+  transform: scale(1.05);
+}
+#equal{
+  grid-column: 2 span;
+  background-color: rgb(98, 214, 56);
+  transition: background 0.5s ease;
+  transition: transform 0.2s ease;
+}
+#equal:hover{
+  background:rgb(48, 149, 48);
+  transform: scale(2px);
+}
+#input{
+  height: 60px;
+  width: 100%;
+  padding: 5px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px rgb(136, 128, 128);
+  font-size: 2rem;
+  color: antiquewhite;
+  text-align: right;
+}
+.operator{
+  color: rgb(22, 185, 22);
+}
+#clear{
+  background:red;
+}
+
